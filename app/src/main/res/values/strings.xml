@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Weather Activities</string>
+    <string name="city_search_label">City</string>
+    <string name="city_search_placeholder">Search for a city</string>
+    <string name="city_search_hint">Enter at least two characters to search</string>
+    <string name="city_search_action">Search</string>
+    <string name="city_search_idle_title">Find a City</string>
+    <string name="city_search_idle_message">Search for a city to discover suitable activities.</string>
+    <string name="city_search_loading">Searching…</string>
+    <string name="city_search_empty_title">No Cities Found</string>
+    <string name="city_search_empty_message">Try searching for another city.</string>
+    <string name="city_search_error_title">Search Failed</string>
+    <string name="city_search_error_message">Unable to search for cities. Please try again.</string>
+    <string name="city_search_select">Select %1$s</string>
+    <string name="activity_skiing">Skiing</string>
+    <string name="activity_surfing">Surfing</string>
+    <string name="activity_outdoor">Outdoor sightseeing</string>
+    <string name="activity_indoor">Indoor sightseeing</string>
+    <string name="recommendations_back">Back</string>
+    <string name="recommendations_refresh">Refresh</string>
+    <string name="recommendations_retry">Try again</string>
+    <string name="recommendations_loading">Loading recommendations…</string>
+    <string name="recommendations_empty">No Recommendations</string>
+    <string name="recommendations_error">Unable to Load</string>
+    <string name="recommendations_error_message">Unable to load recommendations. Please try again.</string>
+    <string name="recommendations_refresh_error">Unable to Refresh</string>
+    <string name="recommendations_refresh_error_message">Showing previous recommendations. Please try again.</string>
+    <string name="recommendations_ok">OK</string>
+    <string name="recommendations_score">%1$d/100</string>
+    <string name="recommendations_best_day">Best day: %1$s</string>
+    <string name="recommendations_day_unavailable">Not available</string>
+</resources>

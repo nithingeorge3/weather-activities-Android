@@ -1,0 +1,46 @@
+# Local build caches and machine configuration
+.gradle/
+.gradle-user-home/
+.android-user-home/
+.kotlin/
+.idea/
+.vscode/
+**/build/
+local.properties
+*.iml
+.DS_Store
+captures/
+externalNativeBuild/
+.externalNativeBuild/
+.cxx/
+
+# Generated binaries and diagnostics (the Gradle wrapper JAR is intentionally tracked)
+*.apk
+*.aab
+*.ap_
+*.dex
+*.hprof
+*.log
+*.log.*
+
+# Signing material and credentials
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+key.properties
+keystore.properties
+signing.properties
+secrets.properties
+credentials.json
+credentials-*.json
+.env
+.env.*
+
+# Editor and temporary files
+*.swp
+*.swo
+*.tmp
+*~
